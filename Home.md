@@ -6,6 +6,7 @@ Pages:
 
 * [Submission checklist](Submission-checklist) - things that often come up in reviews.
 * [Overlap with existing mods](Overlap-with-existing-mods) - what to do if a similar mod is already in the catalog.
+* [Adapting reviews to the AI era](Adapting-reviews-to-the-AI-era) - how new submissions are prioritized for review, and how users can try unreviewed mods.
 
 ## Submitting a new mod
 
