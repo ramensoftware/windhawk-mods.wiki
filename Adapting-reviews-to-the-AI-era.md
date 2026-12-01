@@ -15,6 +15,15 @@ The solution being tested right now consists of two parts:
 
 It's too early to say how effective this solution will be. The goal is to prioritize the submissions that stand out, whether for their quality, user demand or other reasons, and get them merged into the official catalog.
 
+## Improving your submission's chances
+
+Since not every submission gets reviewed, avoid the following, which make a submission much less likely to be reviewed and merged:
+
+* **Overlap with an existing mod.** If a similar mod is already in the catalog, follow [Overlap with existing mods](Overlap-with-existing-mods). Often the better path is to offer your changes to the existing mod's author.
+* **Unaddressed AI review findings.** Fix each finding, or add a short note explaining why you didn't. See the [Submission checklist](Submission-checklist#the-pull-request).
+* **No screenshot or GIF.** It's the quickest way for reviewers and users to see what the mod does.
+* **Blatantly low quality.** For example, a mod that doesn't work, a readme that doesn't explain what the mod does, or AI-generated code that was submitted without being tested.
+
 ## Other options that were considered
 
 ### Review mods at a fixed or best-effort rate
